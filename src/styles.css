@@ -1,1 +1,20 @@
 /* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+
+@import "preline/variants.css";
+
+@plugin "@tailwindcss/forms";
+
+body {
+  background-image: url('/assets/bg_image.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  /* opcional: mantener fija al hacer scroll */
+  /* background-attachment: fixed; */
+}
+
+button {
+  cursor: pointer;
+}
+
